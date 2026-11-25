@@ -1,0 +1,20 @@
+      Window #5: WindowStateAnimator{cab773e StatusBar}
+  mCurrentFocus=Window{18d6732 u0 dev.karim.lifedashboard/dev.karim.lifedashboard.MainActivity}
+    mStatusBar=Window{ff93e22 u0 StatusBar}
+    mNavigationBar=Window{7a14fa0 u0 Taskbar}
+    mNavigationBarCanMove=false
+    mNavigationBarPosition=4
+    mTopGestureHost=Window{ff93e22 u0 StatusBar}
+    mLastStatusBarAppearanceRegions=
+    mStatusBarBackgroundWindows=
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+        InsetsSource id=ebf50000 type=statusBars frame=[0,0][320,24] visible=true flags= sideHint=TOP boundingRects=null
+        InsetsSource id=683b0001 type=navigationBars frame=[0,616][320,640] visible=true flags=SUPPRESS_SCRIM|ANIMATE_RESIZING sideHint=BOTTOM boundingRects=null
+        InsetsSourceControl: {ebf50000 mType=statusBars initiallyVisible mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=24, right=0, bottom=0}}
+        InsetsSourceControl: {683b0001 mType=navigationBars initiallyVisible mSurfacePosition=Point(0, 616) mInsetsHint=Insets{left=0, top=0, right=0, bottom=24}}
+        mSource=InsetsSource id=683b0001 type=navigationBars frame=[0,616][320,640] visible=true flags=SUPPRESS_SCRIM|ANIMATE_RESIZING sideHint=BOTTOM boundingRects=null
+        mControl=InsetsSourceControl mId=683b0001 mType=navigationBars mLeash=Surface(name=Surface(name=7a14fa0 Taskbar)/@0x5578c73 - animation-leash of insets_animation)/@0x214644a mInitiallyVisible=true mSurfacePosition=Point(0, 616) mInsetsHint=Insets{left=0, top=0, right=0, bottom=24} mSkipAnimationOnce=false
+        mWindowContainer=Window{ff93e22 u0 StatusBar}
+        mWindowContainer=Window{ff93e22 u0 StatusBar}
+        mSource=InsetsSource id=ebf50000 type=statusBars frame=[0,0][320,24] visible=true flags= sideHint=TOP boundingRects=null
+        mControl=InsetsSourceControl mId=ebf50000 mType=statusBars mLeash=Surface(name=Surface(name=ff93e22 StatusBar)/@0xc200954 - animation-leash of insets_animation)/@0xd61bcd8 mInitiallyVisible=true mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=24, right=0, bottom=0} mSkipAnimationOnce=false

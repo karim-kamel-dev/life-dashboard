@@ -1,0 +1,7 @@
+Starting: Intent { cmp=dev.karim.lifedashboard/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: dev.karim.lifedashboard/.MainActivity
+TotalTime: 5042
+WaitTime: 5046
+Complete
