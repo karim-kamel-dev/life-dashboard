@@ -1,0 +1,25 @@
+SHARE chooser visible=true pkg-now=android
+SAVE_FILE documentsui shown=true
+SAVE_FILE save button closed picker with try0
+SAVE_FILE picker closed=true
+SAVE_FILE files on device: 
+SAVE_FILE content head: 
+SAVE_BACKUP documentsui shown=true
+SAVE_BACKUP save button closed picker with try0
+SAVE_BACKUP picker closed=true files= size=
+RESTORE data changed to opening=Opening(amount=99.0, date=2026-02-02)
+RESTORE documentsui shown=true
+RESTORE pick file closed picker with try0
+RESTORE picker closed=true
+RESTORE opening after=1234.0 (expect 1234.0 if restored)
+PRINT printspooler shown=true
+PRINT resource ids: com.android.printspooler:id/expand_collapse_icon,com.android.printspooler:id/expand_collapse_handle,com.android.printspooler:id/dynamic_content,com.android.printspooler:id/destination_spinner,com.android.printspooler:id/static_content,com.android.printspooler:id/copies_count_summary,com.android.printspooler:id/paper_size_summary,com.android.printspooler:id/summary_content,com.android.printspooler:id/embedded_content_scrim,com.android.printspooler:id/page_content,com.android.printspooler:id/page_number,com.android.printspooler:id/page_selector,com.android.printspooler:id/page_footer,com.android.printspooler:id/preview_page,com.android.printspooler:id/preview_content,com.android.printspooler:id/embedded_content_container,com.android.printspooler:id/options_content,android:id/content
+PRINT spinner found=true
+PRINT texts in dropdown: Save as PDF | All printers…
+PRINT 'Save as PDF' option found=true
+PRINT resource ids after selecting: com.android.printspooler:id/expand_collapse_icon,com.android.printspooler:id/expand_collapse_handle,com.android.printspooler:id/dynamic_content,com.android.printspooler:id/icon,com.android.printspooler:id/title,com.android.printspooler:id/destination_spinner,com.android.printspooler:id/static_content,com.android.printspooler:id/copies_count_summary,com.android.printspooler:id/paper_size_summary,com.android.printspooler:id/summary_content,com.android.printspooler:id/embedded_content_scrim,com.android.printspooler:id/page_content,com.android.printspooler:id/page_number,com.android.printspooler:id/page_selector,com.android.printspooler:id/page_footer,com.android.printspooler:id/preview_page,com.android.printspooler:id/preview_content,com.android.printspooler:id/embedded_content_container,com.android.printspooler:id/print_button,com.android.printspooler:id/options_content,android:id/content
+PRINT button found=true desc=Save to PDF
+PRINT save dialog docsOpen=true
+PRINT save pdf closed picker with try0
+PRINT pdf dialog closed=true
+PRINT pdf files: 

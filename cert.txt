@@ -1,0 +1,3 @@
+V2 Signer: certificate DN: CN=Life Dashboard, O=Karim Kamel, C=EG
+V2 Signer: certificate SHA-256 digest: a1dc295a7466503688116fab5019d4113078de5c50a9da206ff667f69f1ed455
+signing=stable

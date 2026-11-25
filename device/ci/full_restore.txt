@@ -1,0 +1,1 @@
+restore equal: days=59 photos=6

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.karim.lifedashboard.ShotTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-25T20:11:28" hostname="runnervm0hi8g" time="113.96">
+  <properties/>
+  <testcase name="a_today_olive" classname="dev.karim.lifedashboard.ShotTest" time="10.683"/>
+  <testcase name="j_settings_en" classname="dev.karim.lifedashboard.ShotTest" time="10.42"/>
+  <testcase name="d_money_graphite" classname="dev.karim.lifedashboard.ShotTest" time="10.361"/>
+  <testcase name="c_year_olive" classname="dev.karim.lifedashboard.ShotTest" time="10.328"/>
+  <testcase name="k_today_ru" classname="dev.karim.lifedashboard.ShotTest" time="10.337"/>
+  <testcase name="f_settings_olive" classname="dev.karim.lifedashboard.ShotTest" time="10.335"/>
+  <testcase name="h_today_zh" classname="dev.karim.lifedashboard.ShotTest" time="10.272"/>
+  <testcase name="g_today_graphite_light" classname="dev.karim.lifedashboard.ShotTest" time="10.325"/>
+  <testcase name="e_photos_olive" classname="dev.karim.lifedashboard.ShotTest" time="10.402"/>
+  <testcase name="i_money_de" classname="dev.karim.lifedashboard.ShotTest" time="10.241"/>
+  <testcase name="b_today_graphite" classname="dev.karim.lifedashboard.ShotTest" time="10.256"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

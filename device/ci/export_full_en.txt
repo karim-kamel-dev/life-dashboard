@@ -1,0 +1,614 @@
+Life Dashboard summary from 2026-09-12 to 2026-11-25
+Note: this is a personal log. Days with no entry do not mean I did nothing, and an activity I did not answer is not a "no".
+
+== Activity frequency ==
+Days with entries: 59
+- Ate healthy: did 30, did not 19, unanswered 10 (share done among answered: 61%)
+- Worked out: did 29, did not 10, unanswered 20 (share done among answered: 74%)
+- Went for a walk: did 19, did not 20, unanswered 20 (share done among answered: 49%)
+- Drew: did 30, did not 20, unanswered 9 (share done among answered: 60%)
+- Took photos: did 30, did not 9, unanswered 20 (share done among answered: 77%)
+- Sang: did 19, did not 20, unanswered 20 (share done among answered: 49%)
+- Worked: did 20, did not 20, unanswered 19 (share done among answered: 50%)
+- Improved a skill: did 30, did not 19, unanswered 10 (share done among answered: 61%)
+
+== Day details ==
+2026-09-13
+  - Ate healthy: Done
+  - Worked out: Done | كتبت فكرة جديدة
+  - Drew: Not done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-09-14
+  - Ate healthy: Unanswered | تعبان شوية
+  - Worked out: Not done
+  - Went for a walk: Done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-09-15
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Done
+  - Improved a skill: Not done | Short run, felt good
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-09-16
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done | مشيت نص ساعة
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-09-17
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Went for a walk: Done
+  - Took photos: Not done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-09-18
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done | كتبت فكرة جديدة
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-09-20
+  - Ate healthy: Done
+  - Worked out: Done
+  - Went for a walk: Unanswered | Short run, felt good
+  - Drew: Not done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-09-21
+  - Worked out: Not done | مشيت نص ساعة
+  - Went for a walk: Done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-09-23
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Done | كتبت فكرة جديدة
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-09-24
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Went for a walk: Done
+  - Took photos: Not done
+  - Sang: Done
+  - Worked: Unanswered | تعبان شوية
+  - Improved a skill: Not done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-09-25
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done
+  - Sang: Unanswered | Short run, felt good
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-09-27
+  - Ate healthy: Done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-09-28
+  - Worked out: Not done
+  - Went for a walk: Done | كتبت فكرة جديدة
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-09-29
+  - Ate healthy: Not done
+  - Worked out: Done | تعبان شوية
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-09-30
+  - Ate healthy: Done | Short run, felt good
+  - Went for a walk: Not done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-01
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Went for a walk: Done
+  - Took photos: Not done
+  - Sang: Done
+  - Improved a skill: Not done | مشيت نص ساعة
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-10-02
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-04
+  - Ate healthy: Done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done | تعبان شوية
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-05
+  - Worked out: Not done
+  - Went for a walk: Done
+  - Drew: Done | Short run, felt good
+  - Sang: Not done
+  - Worked: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-10-06
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Went for a walk: Unanswered | مشيت نص ساعة
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-07
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-10-08
+  - Ate healthy: Not done | كتبت فكرة جديدة
+  - Worked out: Done
+  - Went for a walk: Done
+  - Took photos: Not done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-09
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done | تعبان شوية
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-10-11
+  - Ate healthy: Done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Unanswered | مشيت نص ساعة
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-10-12
+  - Worked out: Not done
+  - Went for a walk: Done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-13
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Drew: Not done | كتبت فكرة جديدة
+  - Took photos: Done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-10-15
+  - Ate healthy: Not done
+  - Worked out: Done | Short run, felt good
+  - Went for a walk: Done
+  - Took photos: Not done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-10-16
+  - Ate healthy: Done | مشيت نص ساعة
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-18
+  - Ate healthy: Done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Worked: Not done | كتبت فكرة جديدة
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-19
+  - Worked out: Not done
+  - Went for a walk: Done
+  - Drew: Done
+  - Sang: Not done | تعبان شوية
+  - Worked: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-10-20
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done | Short run, felt good
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-21
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done | مشيت نص ساعة
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-10-22
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Went for a walk: Done
+  - Took photos: Not done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-23
+  - Ate healthy: Done
+  - Worked out: Unanswered | كتبت فكرة جديدة
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-10-26
+  - Worked out: Not done
+  - Went for a walk: Done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done | مشيت نص ساعة
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-27
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-10-28
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Unanswered | كتبت فكرة جديدة
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-10-29
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Went for a walk: Done
+  - Drew: Unanswered | تعبان شوية
+  - Took photos: Not done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-10-30
+  - Ate healthy: Done
+  - Went for a walk: Not done | Short run, felt good
+  - Drew: Done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-01
+  - Ate healthy: Done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-02
+  - Worked out: Not done
+  - Went for a walk: Done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Unanswered | كتبت فكرة جديدة
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-11-03
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Done
+  - Worked: Unanswered | تعبان شوية
+  - Improved a skill: Not done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-04
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Sang: Not done | Short run, felt good
+  - Worked: Done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-11-06
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-11-08
+  - Ate healthy: Done
+  - Worked out: Done | تعبان شوية
+  - Drew: Not done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-11-09
+  - Ate healthy: Unanswered | Short run, felt good
+  - Worked out: Not done
+  - Went for a walk: Done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-10
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Done | photos: 1
+  - Improved a skill: Not done | مشيت نص ساعة
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-11-11
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-12
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Went for a walk: Done
+  - Took photos: Not done
+  - Sang: Done | كتبت فكرة جديدة
+  - Improved a skill: Not done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-11-13
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done | تعبان شوية | photos: 1
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-15
+  - Ate healthy: Done
+  - Worked out: Done
+  - Went for a walk: Unanswered | مشيت نص ساعة
+  - Drew: Not done
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-17
+  - Ate healthy: Not done | كتبت فكرة جديدة
+  - Worked out: Done
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-18
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Done | تعبان شوية
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-11-19
+  - Ate healthy: Not done
+  - Worked out: Done
+  - Went for a walk: Done | photos: 1
+  - Took photos: Not done
+  - Sang: Done
+  - Worked: Unanswered | Short run, felt good
+  - Improved a skill: Not done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-20
+  - Ate healthy: Done
+  - Went for a walk: Not done
+  - Drew: Done
+  - Took photos: Done
+  - Sang: Unanswered | مشيت نص ساعة
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+2026-11-22
+  - Ate healthy: Done
+  - Worked out: Done | photos: 1
+  - Drew: Not done | كتبت فكرة جديدة
+  - Took photos: Done
+  - Worked: Not done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+2026-11-23
+  - Worked out: Not done
+  - Went for a walk: Done | تعبان شوية
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Hour 10: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+2026-11-24
+  - Ate healthy: Not done
+  - Worked out: Done | Short run, felt good
+  - Drew: Not done
+  - Took photos: Done
+  - Sang: Done
+  - Improved a skill: Not done
+  - Hour 9: شغل
+  - Hour 13: Lunch
+2026-11-25
+  - Ate healthy: Done | مشيت نص ساعة | photos: 1
+  - Went for a walk: Not done
+  - Drew: Done
+  - Sang: Not done
+  - Worked: Done
+  - Improved a skill: Done
+  - Hour 8: شغل
+  - Hour 13: Lunch
+  - Hour 20: تمرين
+
+== Money (only what was recorded) ==
+Opening balance: 2000 on 2026-09-16
+2026-09-16: income 220, expense Not recorded, change 220, computed balance 2220
+2026-09-17: income Not recorded, expense 109.5, change -109.5, computed balance 2110.5
+2026-09-20: income Not recorded, expense 106.5, change -106.5, computed balance 2004
+2026-09-21: income 215, expense Not recorded, change 215, computed balance 2219
+2026-09-23: income Not recorded, expense 103.5, change -103.5, computed balance 2115.5
+2026-09-29: income Not recorded, expense 97.5, change -97.5, computed balance 2018
+2026-10-01: income 205, expense Not recorded, change 205, computed balance 2223
+2026-10-02: income Not recorded, expense 94.5, change -94.5, computed balance 2128.5
+2026-10-05: income Not recorded, expense 91.5, change -91.5, computed balance 2037
+2026-10-06: income 200, expense Not recorded, change 200, computed balance 2237
+2026-10-08: income Not recorded, expense 88.5, change -88.5, computed balance 2148.5
+2026-10-11: income 195, expense 85.5, change 109.5, computed balance 2258
+2026-10-16: income 190, expense Not recorded, change 190, computed balance 2448
+2026-10-20: income Not recorded, expense 76.5, change -76.5, computed balance 2371.5
+2026-10-21: income 185, expense Not recorded, change 185, computed balance 2556.5
+2026-10-23: income Not recorded, expense 73.5, change -73.5, computed balance 2483
+2026-10-26: income 180, expense 70.5, change 109.5, computed balance 2592.5
+2026-10-29: income Not recorded, expense 67.5, change -67.5, computed balance 2525
+2026-11-01: income Not recorded, expense 64.5, change -64.5, computed balance 2460.5
+2026-11-04: income Not recorded, expense 61.5, change -61.5, computed balance 2399
+2026-11-10: income 165, expense 55.5, change 109.5, computed balance 2508.5
+2026-11-13: income Not recorded, expense 52.5, change -52.5, computed balance 2456
+2026-11-15: income 160, expense Not recorded, change 160, computed balance 2616
+2026-11-19: income Not recorded, expense 46.5, change -46.5, computed balance 2569.5
+2026-11-20: income 155, expense Not recorded, change 155, computed balance 2724.5
+2026-11-22: income Not recorded, expense 43.5, change -43.5, computed balance 2681
+2026-11-25: income 150, expense 40.5, change 109.5, computed balance 2790.5
+The computed balance is based only on what was recorded, not my real balance. An empty field is not zero.
+
+== Question for review ==
+Based only on this log, what probable patterns can be noticed and what improvements could I try? Please distinguish a probable pattern from a proven cause, do not treat empty days or rest as failure, and do not give medical or financial advice.

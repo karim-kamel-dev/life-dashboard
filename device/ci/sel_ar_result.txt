@@ -1,0 +1,1 @@
+toggle ok: none->0, all->6, two off->4, one back->5

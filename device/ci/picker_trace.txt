@@ -1,0 +1,10 @@
+inserted image content://media/external/images/media/20
+documentsui shown: true
+A: a11y icon_thumb nodes=0
+B: dpad down + center
+B: picker still open
+C: tile bounds=Rect(24, 200 - 109, 285)
+C: tapped 66,271
+picked: true
+photos before=0 after=1
+copied file exists=true bytes=1096
