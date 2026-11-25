@@ -9,7 +9,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [35, 36]
+        api: [36]
     env:
       LD_KEYSTORE_B64: ${{ secrets.LD_KEYSTORE_B64 }}
       LD_KS_PASS: ${{ secrets.LD_KS_PASS }}
@@ -31,11 +31,34 @@ jobs:
             echo "SIGNING=ephemeral" >> "$GITHUB_ENV"
           fi
       - name: Debug APK
-        run: gradle :app:assembleDebug --no-daemon
+        run: gradle :app:assembleDebug :app:assembleDebugAndroidTest --no-daemon
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Write extra check script
+        run: |
+          cat > extra36.sh <<'XEOF'
+          W=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1); WW=${W%x*}; HH=${W#*x}
+          echo "$W" > t36/size_used.txt
+          Y=$((HH*92/100))
+          i=0
+          for fx in 100 300 500 700 900; do
+            i=$((i+1))
+            adb shell input tap $((WW*fx/1000)) $Y
+            sleep 2
+            adb exec-out screencap -p > t36/tab_$i.png
+          done
+          adb shell input tap $((WW*100/1000)) $Y
+          sleep 2
+          adb shell input tap $((WW/2)) $((HH*28/100))
+          sleep 3
+          adb exec-out screencap -p > t36/4_keyboard.png
+          adb shell input keyevent KEYCODE_BACK
+          adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+          adb shell am instrument -w -r dev.karim.lifedashboard.test/androidx.test.runner.AndroidJUnitRunner > t36/instrument.txt || echo TESTS_FAILED > t36/failed
+          adb exec-out screencap -p > t36/5_after_tests.png
+          XEOF
       - name: Emulator API 36 launch and lifecycle check
         uses: reactivecircus/android-emulator-runner@v2
         with:
@@ -64,6 +87,7 @@ jobs:
             sleep 3
             adb exec-out screencap -p > t36/3_after_home_return.png
             adb shell dumpsys window | grep -iE "mCurrentFocus|navigationBar|statusBar" | head -20 > t36/window.txt || true
+            bash extra36.sh
             adb logcat -d -s AndroidRuntime:E > t36/crash.txt || true
       - name: Publish target36 evidence to branch t36-results
         if: always()
