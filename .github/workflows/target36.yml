@@ -6,6 +6,10 @@ permissions:
 jobs:
   build-test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [35, 36]
     env:
       LD_KEYSTORE_B64: ${{ secrets.LD_KEYSTORE_B64 }}
       LD_KS_PASS: ${{ secrets.LD_KS_PASS }}
@@ -35,7 +39,9 @@ jobs:
       - name: Emulator API 36 launch and lifecycle check
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 36
+          api-level: ${{ matrix.api }}
+          emulator-boot-timeout: 1200
+          disable-animations: true
           arch: x86_64
           target: google_apis
           script: |
@@ -65,8 +71,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name ci; git config user.email ci@example.invalid
-          git checkout --orphan t36-results
+          git checkout --orphan t36-results-${{ matrix.api }}
           git rm -rf -q . || true
           cp -r t36/* . || true
           git add -A; git commit -q -m "target36 evidence"
-          git push -f origin t36-results
+          git push -f origin t36-results-${{ matrix.api }}
