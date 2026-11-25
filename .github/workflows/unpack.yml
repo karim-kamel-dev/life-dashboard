@@ -1,0 +1,19 @@
+name: unpack-source
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract source archive into the repo and commit
+        run: |
+          F=src.b64; base64 -d "$F" | tar xz
+          cp -r LifeDashboard/. .
+          rm -rf LifeDashboard "$F"
+          rm -f local.properties
+          printf 'build/\n.gradle/\nlocal.properties\nshots/\n' > .gitignore
+          git config user.name ci && git config user.email ci@example.invalid
+          git add -A && git commit -m "Add Life Dashboard source" && git push
