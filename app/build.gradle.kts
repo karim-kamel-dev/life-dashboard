@@ -4,11 +4,11 @@ plugins {
 }
 android {
     namespace = "dev.karim.lifedashboard"
-    compileSdk = 34
+    compileSdk = 36
     defaultConfig {
         applicationId = "dev.karim.lifedashboard"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 36
         versionCode = 1
         versionName = "0.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

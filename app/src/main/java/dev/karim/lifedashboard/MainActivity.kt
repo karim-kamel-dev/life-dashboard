@@ -95,7 +95,7 @@ fun App(store: Store, initial: AppData? = null, startTab: Int = 0, startDate: Lo
         solid = glass.compositeOver(bot))
     Lang.cur = Lang.resolve(data.lang)
     CompositionLocalProvider(LocalC provides c, LocalLayoutDirection provides (if (Lang.isRtl()) LayoutDirection.Rtl else LayoutDirection.Ltr)) {
-        Column(Modifier.fillMaxSize().background(c.bgBrush).statusBarsPadding()) {
+        Column(Modifier.fillMaxSize().background(c.bgBrush).statusBarsPadding().navigationBarsPadding().imePadding()) {
             Box(Modifier.weight(1f)) {
                 when (tab) {
                     0 -> TodayScreen(data, update, date) { date = it }
