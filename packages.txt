@@ -1,0 +1,2 @@
+package:dev.karim.lifedashboard
+package:dev.karim.lifedashboard.test

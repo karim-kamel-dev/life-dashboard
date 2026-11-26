@@ -1,0 +1,5 @@
+SHARE chooser visible=true pkg-now=com.android.intentresolver
+SAVE_FILE documentsui shown=false
+SAVE_FILE picker closed=true
+SAVE_FILE files on device: 
+SAVE_FILE content head: 
