@@ -1,5 +1,9 @@
 # Life Dashboard
 
+> This is the development repository. The published preview, with a cleaned commit history
+> and the downloadable APK, is [life-dashboard-app](https://github.com/karim-kamel-dev/life-dashboard-app).
+> The two carry the same app; this one keeps the working history.
+
 A private, offline Android app to log your day and see your own patterns.
 
 - Fixed checklist of 8 starter activities per day: green (done), red (not done), or unanswered, with a notes box and photos for each. The 8 activities are a starting list; adding or editing activities is not built yet.
