@@ -20,7 +20,7 @@ Insights are frequencies of what you recorded. They say "probable pattern", neve
 
 ## Install
 
-Download the APK from the Releases page and open it on an Android phone (Android 8.0 or newer). Android will ask you to allow installing from your browser or file manager. The APK is signed with a key kept in this repository's CI secrets, and is not from Google Play.
+Download the APK from the [life-dashboard-app releases page](https://github.com/karim-kamel-dev/life-dashboard-app/releases) and open it on an Android phone (Android 8.0 or newer). Android will ask you to allow installing from your browser or file manager. The APK is signed with a key kept in this repository's CI secrets, and is not from Google Play.
 
 ## Build
 
